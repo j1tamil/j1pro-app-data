@@ -2,8 +2,8 @@
  "latest_code": 55,
  "latest_name": "2.5",
  "short": "Google sign-in, School Textbooks for Tamil Nadu and Kerala, practice MCQs for every engineering theory subject, safer online updates.",
- "important_below": 0,
- "important_msg": "",
+ "important_below": 55,
+ "important_msg": "J1 Pro 2.5 is available with Google sign-in, new School Textbooks and more. Please update from Google Play to keep getting the latest features and fixes.",
  "notes": [
   {
    "v": "2.5",
@@ -28,3 +28,4 @@
   }
  ]
 }
+
