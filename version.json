@@ -1,10 +1,21 @@
 {
- "latest_code": 53,
- "latest_name": "2.4",
- "short": "Update notice, online updates for exam dates and syllabus, simpler Engineering Syllabus.",
+ "latest_code": 55,
+ "latest_name": "2.5",
+ "short": "Google sign-in, School Textbooks for Tamil Nadu and Kerala, practice MCQs for every engineering theory subject, safer online updates.",
  "important_below": 0,
  "important_msg": "",
  "notes": [
+  {
+   "v": "2.5",
+   "d": "November 2026",
+   "i": [
+    "Continue with Google sign-in",
+    "School Textbooks: Tamil Nadu (Class 6–12) and Kerala (Class 1–12) added",
+    "Engineering Syllabus: practice MCQs for all 161 theory subjects and more free learning resources",
+    "Government Exams: updated dates and official sources",
+    "Login stays signed in after closing the app"
+   ]
+  },
   {
    "v": "2.4",
    "d": "November 2026",
