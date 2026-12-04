@@ -1,7 +1,7 @@
 {
- "ver": 2026111701,
+ "ver": 2026120401,
  "app_min": 53,
- "updated": "17 November 2026",
+ "updated": "4 December 2026",
  "notice": "",
  "exams": {
   "upsc_cse": {
@@ -311,52 +311,56 @@
   },
   "upsc_nda": {
    "dates": {
-    "label": "OFFICIAL CALENDAR",
-    "basis": "UPSC Calendar 2027 (official, tentative) · checked 9 Nov 2026",
+    "label": "OFFICIAL",
+    "basis": "UPSC notification NDA & NA (I) 2027 (2 Dec 2026) and UPSC Calendar 2027 · checked 4 Dec 2026",
     "rows": [
      [
       "NDA & NA (I) 2027 notification",
       "2 Dec 2026"
      ],
      [
-      "Last date",
-      "22 Dec 2026"
+      "Online application",
+      "2 Dec – 22 Dec 2026, till 6:00 PM (no correction after submission)"
      ],
      [
       "NDA (I) exam",
       "11 Apr 2027"
      ],
      [
+      "Vacancies (I) 2027",
+      "394 (approximate, provisional)"
+     ],
+     [
       "NDA (II) notification",
-      "12 May 2027"
+      "12 May 2027 (calendar, tentative)"
      ],
      [
       "Last date (II)",
-      "1 Jun 2027"
+      "1 Jun 2027 (calendar, tentative)"
      ],
      [
       "NDA (II) exam",
-      "19 Sep 2027"
+      "19 Sep 2027 (calendar, tentative)"
      ]
     ],
     "hist": [
      "Held twice a year – April and September"
     ],
-    "src": "https://www.upsc.gov.in/"
+    "src": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/"
    },
    "fee": {
-    "year": "NDA 2026 notification",
+    "year": "NDA & NA (I) 2027 notification (2 Dec 2026)",
     "rows": [
      [
-      "General / OBC",
+      "General / OBC / EWS",
       "₹100"
      ],
      [
-      "SC, ST, women, wards of JCOs/NCOs/ORs (as notified)",
+      "Women, SC, ST, wards of JCOs/NCOs/ORs (as notified)",
       "No fee"
      ]
     ],
-    "src": "https://www.upsc.gov.in/"
+    "src": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/"
    },
    "web": "https://www.upsc.gov.in/",
    "apply": "https://upsconline.nic.in/",
@@ -408,22 +412,30 @@
   },
   "upsc_cds": {
    "dates": {
-    "label": "OFFICIAL CALENDAR",
-    "basis": "UPSC Calendar 2027 (official, tentative) · checked 9 Nov 2026",
+    "label": "OFFICIAL",
+    "basis": "UPSC notice CDS (I) 2027 (2 Dec 2026) and UPSC Calendar 2027 · checked 4 Dec 2026",
     "rows": [
      [
-      "CDS (II) 2027 exam",
-      "19 Sep 2027"
+      "CDS (I) 2027 notification",
+      "2 Dec 2026"
      ],
      [
-      "CDS (I) 2027",
-      "Check the UPSC calendar / notification – not confirmed in J1 Pro"
+      "Last date to apply",
+      "22 Dec 2026, 6:00 PM"
+     ],
+     [
+      "CDS (I) 2027 exam",
+      "11 Apr 2027"
+     ],
+     [
+      "CDS (II) 2027 exam",
+      "19 Sep 2027 (calendar, tentative)"
      ]
     ],
     "hist": [
      "Held twice a year with NDA"
     ],
-    "src": "https://www.upsc.gov.in/"
+    "src": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/"
    },
    "fee": {
     "year": "CDS 2026 notification",
@@ -5831,7 +5843,7 @@
   "tnpsc_cts": {
    "dates": {
     "label": "OFFICIAL",
-    "basis": "Separate TNPSC CTS notifications 2026 (interview-posts exam date as reported) · checked 11 Nov 2026",
+    "basis": "Separate TNPSC CTS notifications 2026 and Addendum No. 8A/2026 (5 Nov 2026) · checked 4 Dec 2026",
     "rows": [
      [
       "Non-interview posts – Notification No. 04/2026",
@@ -5854,14 +5866,15 @@
       "31 Aug 2026; apply 7 Sep – 6 Oct 2026 (closed)"
      ],
      [
-      "Interview posts – CBT",
-      "Tentatively Nov – Dec 2026 (reported; check the TNPSC exam schedule)"
+      "Interview posts – exam (Addendum 8A/2026)",
+      "18 – 21 Dec 2026 (subject-wise; see the addendum)"
      ]
     ],
     "hist": [
-     "The earlier J1 Pro dates came from the Annual Planner and were not notification dates."
+     "The earlier J1 Pro dates came from the Annual Planner and were not notification dates.",
+     "Interview-posts exam was earlier listed as 'tentatively Nov – Dec 2026'; Addendum 8A/2026 fixed it at 18 – 21 Dec 2026."
     ],
-    "src": "https://www.tnpsc.gov.in/"
+    "src": "https://tnpsc.gov.in/Document/english/Addendum%208A-2026_English.pdf"
    },
    "fee": {
     "year": "TNPSC CTS 2026 notifications",
